@@ -12,7 +12,7 @@ window.SITE = {
   email: "yaw17beng@outlook.com",
   links: {
     github: "https://github.com/2002-Yaw",
-    linkedin: "https://www.linkedin.com/in/REPLACE-ME/",
+    linkedin: "https://www.linkedin.com/in/yaw-adu-asare-obeng-2544392a7/",
   },
   photo: null, // e.g. "assets/me.jpg"
   focus: ["Embedded systems", "Autonomous driving", "AI products"],
