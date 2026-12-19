@@ -66,7 +66,7 @@ window.EXPERIENCE = [
       "IMU driver, GPS integration and CI for a self-driving Formula Student race car. Our driverless team won the Driverless Cup at Formula Student Germany 2026.",
     body: [
       "E-gnition is TU Hamburg's Formula Student team, about 70 engineering students; its driverless department of 11 builds the system that races the car with nobody in the cockpit.",
-      "I worked on the C++ ROS 2 driver for the car's Xsens IMU and extended it to read GPS from the same unit: request GNSS position data, check the fix quality, convert the raw values and publish a standard NavSatFix message. I also added a clang-format check to the team's GitHub CI.",
+      "I refactored the C++ driver node for the car's Xsens IMU to fit the team's ROS 2 code base and conventions (shared YAML config, standard sensor QoS, named types instead of magic numbers) and ported its GPS handling from the old ROS 1 driver. The node requests GNSS data from the same unit, checks the fix quality, converts the raw values and publishes a standard NavSatFix message. I also added a clang-format check to the team's GitHub CI.",
     ],
     outcome:
       "Our driverless team won the Driverless Cup at Formula Student Germany 2026 in Hockenheim.",
