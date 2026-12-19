@@ -40,16 +40,17 @@ window.EXPERIENCE = [
     place: "Hamburg",
     image: null,
     summary:
-      "Full-stack work on AI-powered products, from the API that serves a model to the screen a user clicks on.",
+      "Full-stack work on the agency's own AI tools, from the database and AI calls to the screens the team uses.",
     body: [
-      "Justaddsugar is a creative agency that builds its own AI tools for content production. As a working student on the product team I work across the stack instead of in one layer.",
+      "Justaddsugar is a creative agency in Hamburg that builds its own AI tools for its teams and clients. I build several of them end to end: data model, backend, AI integration and the interface people work in.",
     ],
     did: [
-      "Build and optimise RESTful APIs in FastAPI that bring AI and machine learning models into production.",
-      "Develop user-facing frontends and the backend architecture behind new product features.",
-      "Deploy and run cloud-native services on Google Cloud Platform for reliable production hosting.",
+      "Built an AI research and briefing tool: a client brief goes in, the app drafts structured rebriefs and research questions with Gemini, and the team edits them and exports PDF or Word documents.",
+      "Built a self-service portal for UGC creators to apply, upload videos and contracts, with automatic Google Drive folders, Supabase as the database and Notion for the team's workflow.",
+      "Work on a client feedback platform: survey links per client, an admin dashboard with analytics and team results, and export to PNG and PowerPoint.",
+      "Contribute to the company's shared AI workspace, a chat app that connects the agency's tools through MCP.",
     ],
-    stack: ["Python", "FastAPI", "JavaScript", "Google Cloud", "REST APIs"],
+    stack: ["TypeScript", "Next.js", "Supabase", "Gemini API", "Vercel", "Python"],
   },
   {
     id: "egnition",
@@ -152,6 +153,7 @@ window.SKILLS = [
       { name: "C", used: ["thesis", "riot"] },
       { name: "C++", used: ["thesis", "egnition"] },
       { name: "Python", used: ["justaddsugar", "egnition", "emnist"] },
+      { name: "TypeScript", used: ["justaddsugar"] },
       { name: "JavaScript", used: ["justaddsugar"] },
       { name: "SQL", used: [] },
       { name: "Julia", used: [] },
@@ -173,6 +175,8 @@ window.SKILLS = [
   {
     group: "Web & cloud",
     items: [
+      { name: "Next.js / React", used: ["justaddsugar"] },
+      { name: "Supabase", used: ["justaddsugar"] },
       { name: "FastAPI", used: ["justaddsugar"] },
       { name: "REST APIs", used: ["justaddsugar"] },
       { name: "Google Cloud", used: ["justaddsugar"] },
