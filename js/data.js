@@ -7,7 +7,7 @@ window.SITE = {
   short: "Yaw Obeng",
   role: "Computer Science student, TU Hamburg",
   intro:
-    "I build software close to the hardware and close to the user: a flash file system for small embedded devices, AI features for production web apps, and before that IMU and GPS software for a self-driving Formula Student car.",
+    "I build software close to the hardware and close to the user: a flash file system for small embedded devices, AI features for production web apps, and IMU and GPS software for a self-driving Formula Student car.",
   location: "Hamburg, Germany",
   email: "yaw17beng@outlook.com",
   links: {
@@ -17,7 +17,7 @@ window.SITE = {
   photo: null, // e.g. "assets/me.jpg"
   focus: ["Embedded systems", "Autonomous driving", "AI products"],
   languages: "English (native), German (fluent), Spanish (A2)",
-  updated: "November 2026",
+  updated: "December 2026",
 };
 
 // "Currently working on" on the home page. Add new projects at the top.

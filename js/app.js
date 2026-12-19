@@ -113,7 +113,7 @@
   function projects() {
     return '<section class="page">' +
       '<div class="page-head"><span class="k">Projects · ' + P.length + "</span><h1>Things I have built</h1>" +
-      "<p>University projects, my thesis and work on the side. Open one to see the problem, what I did and the stack.</p></div>" +
+      "<p>University projects and my bachelor thesis. Open one to see the problem, what I did and the stack.</p></div>" +
       '<div class="grid">' + P.map(projectCard).join("") + "</div>" +
     "</section>";
   }
