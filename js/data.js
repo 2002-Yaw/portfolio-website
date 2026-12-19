@@ -66,7 +66,7 @@ window.EXPERIENCE = [
       "IMU driver, GPS integration and CI for a self-driving Formula Student race car. Our driverless team won the Driverless Cup at Formula Student Germany 2026.",
     body: [
       "E-gnition is TU Hamburg's Formula Student team, about 70 engineering students; its driverless department of 11 builds the system that races the car with nobody in the cockpit.",
-      "I refactored the C++ driver node for the car's Xsens IMU to fit the team's ROS 2 code base: settings moved into the shared config file, the node follows the team's ROS 2 conventions, and it keeps trying to connect until the sensor is ready. I also ported the GPS handling from the old ROS 1 driver, so the same node reads GPS data from the sensor, checks the signal quality, converts it to standard units and publishes it as a standard ROS GPS message. Outside the driver, I added an automatic code-formatting check to the team's GitHub CI that runs on every pull request.",
+      "The car uses an Xsens sensor unit that measures how the car accelerates and turns, and can also report its GPS position. I refactored the C++ ROS 2 node that reads this sensor to fit the team's code base: settings moved into the shared config file, the node follows the team's ROS 2 conventions, and it keeps trying to connect until the sensor is ready. I then extended the node for GPS, so it also reads the position data from the sensor, checks the signal quality, converts it to standard units and publishes it as a standard ROS GPS message. Outside the driver, I added an automatic code-formatting check to the team's GitHub CI that runs on every pull request.",
     ],
     outcome:
       "Our driverless team won the Driverless Cup at Formula Student Germany 2026 in Hockenheim.",
