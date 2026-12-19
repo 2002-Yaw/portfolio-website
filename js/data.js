@@ -7,7 +7,7 @@ window.SITE = {
   short: "Yaw Obeng",
   role: "Computer Science student, TU Hamburg",
   intro:
-    "I build software close to the hardware and close to the user: a flash file system for small embedded devices, AI features for production web apps, and IMU and GPS software for a self-driving Formula Student car.",
+    "I build software close to the hardware and close to the user: flash file system benchmarks on simulated NAND flash, AI features for production web apps, and IMU and GPS software for a self-driving Formula Student car.",
   location: "Hamburg, Germany",
   email: "yaw17beng@outlook.com",
   links: {
@@ -25,7 +25,7 @@ window.SITE = {
 window.NOW = [
   {
     title: "Bachelor thesis",
-    note: "Getting a flash file system (UFFS) running on small embedded devices.",
+    note: "Simulating NAND flash to benchmark the UFFS file system against real hardware.",
     link: "#/projects/thesis",
   },
 ];
@@ -81,23 +81,24 @@ window.EXPERIENCE = [
 window.PROJECTS = [
   {
     id: "thesis",
-    title: "Flash file system for embedded devices",
+    title: "Simulated NAND flash for file system benchmarks",
     kind: "Bachelor thesis",
     year: "2026",
     place: "TU Hamburg",
     image: null,
     summary:
-      "Porting and evaluating a flash file system (UFFS) for resource-constrained embedded devices.",
+      "Connecting a NAND flash simulator to the UFFS file system, so every flash read, write and erase can be counted and timed, and comparing the results with real hardware.",
     body: [
-      "Small embedded devices store data on raw flash memory, which wears out and cannot simply be overwritten like a hard drive. A flash file system handles that: wear levelling, bad blocks and power loss.",
-      "In my bachelor thesis I work with UFFS, an open-source flash file system, and look at how it behaves on a constrained embedded target.",
+      "Embedded devices often store data on raw NAND flash, which has to be erased in blocks before it can be written again and wears out over time. A flash file system like UFFS handles this. To judge how well it does, you need to know how many flash operations a workload causes and how long they take.",
+      "In my bachelor thesis I connect NANDFlashSim, a simulator that models NAND timing cycle by cycle, to a file system benchmark. File workloads run through UFFS down to the simulated flash, and every operation is counted and timed. I then compare these numbers with the same workloads on real NAND flash on an STM32 board.",
     ],
     did: [
-      "Set up and build UFFS for an embedded target with CMake.",
-      "Experiment with flash configurations in a test playground.",
-      "Write up the results in the thesis.",
+      "Built a simulated NAND device in C++ that keeps the data in RAM and asks the simulator how long each operation takes.",
+      "Connected UFFS to that device, so file writes run through the real file system code.",
+      "Wrote a write benchmark that checks the data after a remount and reports operation counts and timing.",
+      "Wrote an STM32 application that runs the same UFFS workloads on real NAND flash, and ran write and read experiments on both setups.",
     ],
-    stack: ["C", "CMake", "Embedded", "NAND flash"],
+    stack: ["C++", "C", "UFFS", "NAND flash", "STM32", "CMake"],
     links: [],
   },
   {
@@ -149,7 +150,7 @@ window.SKILLS = [
     group: "Languages",
     items: [
       { name: "C", used: ["thesis", "riot"] },
-      { name: "C++", used: ["egnition"] },
+      { name: "C++", used: ["thesis", "egnition"] },
       { name: "Python", used: ["justaddsugar", "egnition", "emnist"] },
       { name: "JavaScript", used: ["justaddsugar"] },
       { name: "SQL", used: [] },
