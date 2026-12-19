@@ -121,11 +121,11 @@
   function experience() {
     return '<section class="page">' +
       '<div class="page-head"><h1>Experience</h1>' +
-      "<p>Paid work, team work and projects I've built on my own. Open one for the details.</p></div>" +
+      "<p>Paid work, team work and university projects. Open one for the details.</p></div>" +
       "<div>" + X.map(xpRow).join("") +
         '<a class="xp" href="#/projects">' +
           '<span class="when">2024 – now</span>' +
-          "<div><h3>Solo projects</h3><p>" + esc(P.filter(function (p) { return p.id !== "thesis"; }).map(function (p, i) { return i ? p.title.charAt(0).toLowerCase() + p.title.slice(1) : p.title; }).join(", ")) + " and my bachelor thesis.</p></div>" +
+          "<div><h3>Projects</h3><p>" + esc(P.filter(function (p) { return p.id !== "thesis"; }).map(function (p, i) { return i ? p.title.charAt(0).toLowerCase() + p.title.slice(1) : p.title; }).join(", ")) + " and my bachelor thesis.</p></div>" +
           '<span class="arrow">→</span></a>' +
       "</div>" +
     "</section>";
