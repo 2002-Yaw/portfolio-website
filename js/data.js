@@ -45,12 +45,13 @@ window.EXPERIENCE = [
       "Justaddsugar is a creative agency in Hamburg that builds its own AI tools for its teams and clients. I build several of them end to end: data model, backend, AI integration and the interface people work in.",
     ],
     did: [
-      "Built an AI research and briefing tool: a client brief goes in, the app drafts structured rebriefs and research questions with Gemini, and the team edits them and exports PDF or Word documents.",
-      "Built a self-service portal for UGC creators to apply, upload videos and contracts, with automatic Google Drive folders, Supabase as the database and Notion for the team's workflow.",
-      "Work on a client feedback platform: survey links per client, an admin dashboard with analytics and team results, and export to PNG and PowerPoint.",
-      "Contribute to the company's shared AI workspace, a chat app that connects the agency's tools through MCP.",
+      "Built an AI research and briefing tool in Next.js: API routes turn a client brief, as text or PDF, into structured rebriefs and research questions with the Gemini API, and the team edits them and exports PDF or Word documents.",
+      "Added an MCP server with OAuth sign-in to that tool, so Claude and the agency's other apps can search its knowledge library and pull research results as tools.",
+      "Connected the tool to Google Drive, Gmail, Slack and Notion, and ran a security pass against the OWASP and LLM Top 10, including encryption for stored access tokens.",
+      "Built a self-service portal for UGC creators on Next.js and Supabase: sign-up and login, video and contract uploads, automatic Google Drive folders and sync to Notion.",
+      "Work on a client feedback platform with its own MCP server, so survey links, reminders and result exports can be run from Claude, plus an admin dashboard with analytics and PNG and PowerPoint export.",
     ],
-    stack: ["TypeScript", "Next.js", "Supabase", "Gemini API", "Vercel", "Python"],
+    stack: ["TypeScript", "Next.js", "Supabase", "Gemini API", "MCP", "OAuth", "Vercel", "Python"],
   },
   {
     id: "egnition",
@@ -177,6 +178,7 @@ window.SKILLS = [
     items: [
       { name: "Next.js / React", used: ["justaddsugar"] },
       { name: "Supabase", used: ["justaddsugar"] },
+      { name: "MCP servers", used: ["justaddsugar"] },
       { name: "FastAPI", used: ["justaddsugar"] },
       { name: "REST APIs", used: ["justaddsugar"] },
       { name: "Google Cloud", used: ["justaddsugar"] },
