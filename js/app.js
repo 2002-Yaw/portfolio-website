@@ -120,7 +120,8 @@
 
   function experience() {
     return '<section class="page">' +
-      '<div class="page-head"><h1>Experience</h1></div>' +
+      '<div class="page-head"><h1>Experience</h1>' +
+      "<p>Paid work, team work and projects I've built on my own. Open one for the details.</p></div>" +
       "<div>" + X.map(xpRow).join("") +
         '<a class="xp" href="#/projects">' +
           '<span class="when">2024 – now</span>' +
