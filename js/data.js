@@ -50,8 +50,9 @@ window.EXPERIENCE = [
       "Connected the tool to Google Drive, Gmail, Slack and Notion, and ran a security pass against the OWASP and LLM Top 10, including encryption for stored access tokens.",
       "Built a self-service portal for UGC creators on Next.js and Supabase: sign-up and login, video and contract uploads, automatic Google Drive folders and sync to Notion.",
       "Work on a client feedback platform with its own MCP server, so survey links, reminders and result exports can be run from Claude, plus an admin dashboard with analytics and PNG and PowerPoint export.",
+      "Use Google Cloud to host services and to connect the language models the tools run on.",
     ],
-    stack: ["TypeScript", "Next.js", "Supabase", "Gemini API", "MCP", "OAuth", "Vercel", "Python"],
+    stack: ["TypeScript", "Next.js", "Supabase", "Gemini API", "MCP", "OAuth", "Google Cloud", "Vercel"],
   },
   {
     id: "egnition",
@@ -179,7 +180,6 @@ window.SKILLS = [
       { name: "Next.js / React", used: ["justaddsugar"] },
       { name: "Supabase", used: ["justaddsugar"] },
       { name: "MCP servers", used: ["justaddsugar"] },
-      { name: "FastAPI", used: ["justaddsugar"] },
       { name: "REST APIs", used: ["justaddsugar"] },
       { name: "Google Cloud", used: ["justaddsugar"] },
       { name: "HTML / CSS", used: [] },
