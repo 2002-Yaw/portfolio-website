@@ -120,12 +120,12 @@
 
   function experience() {
     return '<section class="page">' +
-      '<div class="page-head"><span class="k">Experience</span><h1>Where I work</h1>' +
-      "<p>Alongside my studies I write software for a product team and for a driverless race car.</p></div>" +
-      "<div>" + X.map(xpRow).join("") + "</div>" +
-      '<div class="block"><div class="block-head"><span class="k">Education</span></div>' +
-        '<div class="xp" style="cursor:default"><span class="when">Oct 2022 – now</span><div><h3>B.Sc. Computer Science <span class="org">· TU Hamburg</span></h3>' +
-        "<p>Bachelor thesis in 2026 on flash file systems for embedded devices.</p></div><span></span></div>" +
+      '<div class="page-head"><h1>Experience</h1></div>' +
+      "<div>" + X.map(xpRow).join("") +
+        '<a class="xp" href="#/projects">' +
+          '<span class="when">2024 – now</span>' +
+          "<div><h3>Solo projects</h3><p>" + esc(P.filter(function (p) { return p.id !== "thesis"; }).map(function (p, i) { return i ? p.title.charAt(0).toLowerCase() + p.title.slice(1) : p.title; }).join(", ")) + " and my bachelor thesis.</p></div>" +
+          '<span class="arrow">→</span></a>' +
       "</div>" +
     "</section>";
   }
