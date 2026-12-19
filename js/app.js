@@ -153,7 +153,7 @@
           media(it, (isP ? code("P", idx) : code("X", idx)) + " · " + it.id.toUpperCase(), "big") +
           '<div class="prose">' +
             it.body.map(function (b) { return "<p>" + esc(b) + "</p>"; }).join("") +
-            "<h2>What I did</h2><ul>" + it.did.map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("") + "</ul>" +
+            (it.did && it.did.length ? "<h2>What I did</h2><ul>" + it.did.map(function (d) { return "<li>" + esc(d) + "</li>"; }).join("") + "</ul>" : "") +
             (it.outcome ? "<h2>Outcome</h2><p>" + esc(it.outcome) + "</p>" : "") +
           "</div>" +
         "</div>" +

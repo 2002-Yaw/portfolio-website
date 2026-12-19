@@ -63,18 +63,10 @@ window.EXPERIENCE = [
     imageAlt: "The E-gnition Hamburg team on stage at Formula Student Germany 2026, in front of the screen showing 1st place DC Overall, Car 78, Hamburg TU",
     caption: "The team on stage after winning the Driverless Cup at FSG 2026. Photo from E-gnition's LinkedIn post.",
     summary:
-      "IMU and GPS driver and CI pipelines for a self-driving Formula Student race car. Our driverless team won the Driverless Cup at Formula Student Germany 2026.",
+      "IMU driver, GPS integration and CI for a self-driving Formula Student race car. Our driverless team won the Driverless Cup at Formula Student Germany 2026.",
     body: [
-      "E-gnition is TU Hamburg's Formula Student team, about 70 engineering students. The driverless department, 11 people, builds the autonomous system that drives the car with nobody in the cockpit.",
-      "My part was the car's sense of its own motion and position: the driver node for the Xsens IMU, the GPS data that comes from the same unit, and the CI checks that keep the shared codebase clean.",
-    ],
-    did: [
-      "Worked on the ROS 2 driver node for the Xsens IMU (C++), which publishes the car's acceleration and rotation data to the rest of the autonomous stack.",
-      "Added GPS to the IMU node: ported the GPS handling from the old ROS 1 code, read the raw GNSS position data from the sensor and published it as a standard ROS NavSatFix message.",
-      "Made the GPS output reliable: tracked fix quality (3D fix, dead reckoning), logged when the fix is acquired or lost, fixed timestamps and the IMU/GPS message order, and added satellite info.",
-      "Cleaned up the node: topics and settings come from the shared YAML config instead of hard-coded values, and magic numbers became named enums.",
-      "Built CI for the team's GitHub repo, including a clang-format check that runs on every pull request with its own format-check script.",
-      "Kept my branches working as the team moved to a new code base, updating the vehicle simulator, mission state and shared nodes to build again.",
+      "E-gnition is TU Hamburg's Formula Student team, about 70 engineering students; its driverless department of 11 builds the system that races the car with nobody in the cockpit.",
+      "I worked on the C++ ROS 2 driver for the car's Xsens IMU and extended it to read GPS from the same unit: request GNSS position data, check the fix quality, convert the raw values and publish a standard NavSatFix message. On the car the receiver never got a valid fix, so the GPS stayed on my branch while I traced the cause to hardware support, configuration and satellite reception. I also added a clang-format check to the team's GitHub CI.",
     ],
     outcome:
       "Our driverless team won the Driverless Cup at Formula Student Germany 2026 in Hockenheim.",
